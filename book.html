@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <title>Osaka Street Takoyaki | Order</title>
+
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+  <link href="https://fonts.googleapis.com/css?family=Dancing+Script:400,700|Poppins:400,600,700&display=swap" rel="stylesheet">
+  <link href="css/font-awesome.min.css" rel="stylesheet" />
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/responsive.css" rel="stylesheet" />
+</head>
+
+<body class="sub_page">
+
+  <div class="hero_area">
+    <div class="bg-box">
+  <img src="images/hero-bg.jpg" alt="">
+</div>
+    <header class="header_section">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg custom_nav-container ">
+          <a class="navbar-brand" href="index.html">
+            <span>Osaka Street Takoyaki</span>
+          </a>
+
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class=""> </span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav mx-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="menu.html">Menu</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item active">
+                <a class="nav-link" href="book.html">Order <span class="sr-only">(current)</span></a>
+              </li>
+            </ul>
+
+            <div class="user_option">
+              <a class="cart_link" href="menu.html">
+                <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+              </a>
+              <a href="book.html" class="order_online">Order Online</a>
+            </div>
+
+          </div>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <!-- book section (ORDER FORM) -->
+  <section class="book_section layout_padding">
+    <div class="container">
+      <div class="heading_container">
+        <h2>Order Takoyaki</h2>
+        <p style="margin-top:8px;">
+          Fill out the form and we’ll confirm your order via message. (Demo form for website requirement)
+        </p>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6">
+          <div class="form_container">
+
+            <form action="#">
+              <div>
+                <input type="text" class="form-control" placeholder="Full Name" required />
+              </div>
+              <div>
+                <input type="text" class="form-control" placeholder="Mobile Number" required />
+              </div>
+              <div>
+                <input type="email" class="form-control" placeholder="Email (optional)" />
+              </div>
+
+              <div>
+                <select class="form-control nice-select wide" required>
+                  <option value="" disabled selected>Select Takoyaki Flavor</option>
+                  <option>Classic Octopus — ₱75</option>
+                  <option>Cheese Lover — ₱85</option>
+                  <option>Crab Stick (Kani) — ₱80</option>
+                  <option>Ham & Cheese — ₱85</option>
+                  <option>Spicy Tuna — ₱90</option>
+                  <option>Chicken Teriyaki — ₱95</option>
+                  <option>All-in Overload — ₱110</option>
+                </select>
+              </div>
+
+              <div>
+                <select class="form-control nice-select wide" required>
+                  <option value="" disabled selected>Quantity (6 pcs per order)</option>
+                  <option>1 order</option>
+                  <option>2 orders</option>
+                  <option>3 orders</option>
+                  <option>4 orders</option>
+                  <option>5 orders</option>
+                </select>
+              </div>
+
+              <div>
+                <select class="form-control nice-select wide">
+                  <option value="" disabled selected>Add-ons (optional)</option>
+                  <option>Extra Sauce</option>
+                  <option>Extra Mayo</option>
+                  <option>Extra Bonito Flakes</option>
+                  <option>Extra Cheese Drizzle</option>
+                </select>
+              </div>
+
+              <div>
+                <input type="text" class="form-control" placeholder="Delivery Address / Meet-up Location" required />
+              </div>
+
+              <div>
+                <textarea class="form-control" rows="4" placeholder="Notes (e.g., less mayo, extra sauce)"></textarea>
+              </div>
+
+              <div class="btn_box">
+                <button type="submit">Submit Order</button>
+              </div>
+            </form>
+
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="map_container ">
+            <div id="googleMap">
+              <!-- You can keep the template map JS or just show a placeholder -->
+              <div style="height: 100%; display:flex; align-items:center; justify-content:center; background:#f3f3f3; border-radius:12px;">
+                <div style="text-align:center; padding:20px;">
+                  <h5 style="margin-bottom:10px;">Store Location (Sample)</h5>
+                  <p style="margin:0;">Near Campus / City Center</p>
+                  <p style="margin:0;">Open: 11AM - 9PM</p>
+                  <p style="margin:0;">Message us for delivery options.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- row -->
+    </div><!-- container -->
+  </section>
+  <!-- end book section -->
+
+  <footer class="footer_section">
+    <div class="container">
+      <p>&copy; <span id="displayYear"></span> Osaka Street Takoyaki. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+    crossorigin="anonymous"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="js/custom.js"></script>
+  <script>
+    document.getElementById("displayYear").innerHTML = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
